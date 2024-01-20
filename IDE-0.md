@@ -15,6 +15,7 @@
 ## Software Architecture:
 
 ## Process Components: 
+Specific step, phase, or activity within the software development life cycle. For example, it may contain requirements analysis, design, implementation, testing, and deployment, each representing a distinct phase in the development process.
 
 ## Issue Tracking: 
 For issue tracking the team has chosen to use Github issues as an industry standard well-established tool. 
