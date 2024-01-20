@@ -34,6 +34,9 @@ Every pull request will be checked by CI pipeline against all existing tests in 
 ## Version Control Structures: 
 
 ## Tools used: 
-* For Final deployment: Docker
-* For automated testing: Jest
-* For end-to-end testing: Playwright 
+* Final Deployment: Docker
+* UI testing: Jest  
+* End-to-End Testing: Playwright  
+* UI mock: Figma and Canva 
+* Static code analysis: Eslint and Prettier.js
+
