@@ -8,7 +8,7 @@
 * Dev Team Lead: Glenn Tanjoh Jong
 * Q/A Team Lead: Juan Arguello Escalante
 * Dev Team Members: Eric Buell, Cameron Beattie, Daniel Benesh
-* Q/A Team Members: Jozua Villegas, Kamal Zrein
+* Q/A Team Members: Jozua Villegas, Kamal Zrein, Marcus Kruger
 
 ## Description of Chosen Project:
 
