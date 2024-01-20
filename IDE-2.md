@@ -1,1 +1,1 @@
-Team 3: IDE 2 Wiki
+# Team 3: IDE 2 Wiki
