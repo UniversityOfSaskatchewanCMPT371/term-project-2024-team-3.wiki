@@ -11,8 +11,11 @@
 * Q/A Team Members: 
 
 ## Description of Chosen Project:
+
 ## Software Architecture:
+
 ## Process Components: 
+
 ## Issue Tracking: 
 For issue tracking the team has chosen to use Github issues as an industry standard well-established tool. 
 
@@ -21,7 +24,13 @@ The wiki page has been designed with a home page with navigation to other portio
 Other wiki pages are representative of the wikis for the different incremental deliverables. 
 
 ## Continuous Integration:
+
 ## Smoke Testing: 
+
 ## Status Reporting Mechanisms:
+
 ## Version Control Structures: 
+
 ## Tools used: 
+* For automated testing: Jest
+* For end-to-end testing playwright 
