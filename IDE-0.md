@@ -7,8 +7,8 @@
 * Build Master:Ralph Gregorio
 * Dev Team Lead: Glenn Tanjoh Jong
 * Q/A Team Lead: Juan Arguello Escalante
-* Dev Team Members: Eric, Cameron Beattie
-* Q/A Team Members: 
+* Dev Team Members: Eric Buell, Cameron Beattie, Daniel Benesh
+* Q/A Team Members: Jozua Villegas, Kamal Zrein
 
 ## Description of Chosen Project:
 
