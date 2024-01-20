@@ -14,7 +14,12 @@
 ## Software Architecture:
 ## Process Components: 
 ## Issue Tracking: 
+For issue tracking the team has chosen to use Github issues as an industry standard well-established tool. 
+
 ## Wiki Pages: 
+The wiki page has been designed with a home page with navigation to other portions of the wiki. 
+Other wiki pages are representative of the wikis for the different incremental deliverables. 
+
 ## Continuous Integration:
 ## Smoke Testing: 
 ## Status Reporting Mechanisms:
