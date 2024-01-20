@@ -24,7 +24,8 @@ The wiki page has been designed with a home page with navigation to other portio
 Other wiki pages are representative of the wikis for the different incremental deliverables. 
 
 ## Continuous Integration:
-
+Every pull request will be checked by CI pipeline against all existing tests in repository ensuring seamless integration
+ 
 ## Smoke Testing: 
 
 ## Status Reporting Mechanisms:
@@ -33,4 +34,4 @@ Other wiki pages are representative of the wikis for the different incremental d
 
 ## Tools used: 
 * For automated testing: Jest
-* For end-to-end testing playwright 
+* For end-to-end testing: playwright 
