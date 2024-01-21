@@ -25,6 +25,9 @@ Figure 1 is taken from Dr. Fuller's BEAPEngine description document
 
 ## Software Architecture:
 
+We will follow a client-server architecture picking up from what was already provided to us. The website's UI will be the client part of the application while the server will be in charge of processing all the data and handling the ML algorithms used for prediction. 
+
+
 ## Process Components: 
 
 Specific step, phase, or activity within the software development life cycle. For example, it may contain requirements analysis, design, implementation, testing, and deployment, each representing a distinct phase in the development process.
