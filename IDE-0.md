@@ -39,7 +39,14 @@ Every pull request will be checked by CI pipeline against all existing tests in 
 
 ## Status Reporting Mechanisms:
 
-## Version Control Structures: 
+## Version Control Structures:  
+Gitflow Structure:  
+* Main Release Branch
+* Development Branch
+* Individual Feature Branches
+* Possibility of Hotfix Branches
+
+This structure is beneficial to our project because it allows for an additional check for problems to be found before they are merged into the main production branch. This is especially beneficial due to our team being composed of only junior developers.
 
 ## Tools used: 
 
