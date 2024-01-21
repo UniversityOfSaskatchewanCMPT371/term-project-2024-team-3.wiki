@@ -47,6 +47,8 @@ Setup NodeJS and React -> Build both NodeJS and react -> Run all Unit and Integr
  
 ## Smoke Testing: 
 
+* Our initial smoke testing, will consists of using Fitbit and Apple Watch data and upload it to the the server. We will try processing the data and download it as a .csv file. We will also test the different predicting algorithms. 
+
 ## Status Reporting Mechanisms:
 
 ## Version Control Structures:  
