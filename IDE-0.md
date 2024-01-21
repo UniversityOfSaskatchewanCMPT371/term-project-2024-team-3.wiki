@@ -27,6 +27,10 @@ Figure 1 is taken from Dr. Fuller's BEAPEngine description document
 
 We will follow a client-server architecture picking up from what was already provided to us. The website's UI will be the client part of the application while the server will be in charge of processing all the data and handling the ML algorithms used for prediction. 
 
+![image](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/assets/60185117/fcee0f49-cf8d-4904-bcc4-af8c3ea1159f)
+
+Figure 2 is taken from Dr. Fuller's BEAPEngine description document
+
 
 ## Process Components: 
 
