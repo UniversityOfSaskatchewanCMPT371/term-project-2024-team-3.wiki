@@ -14,9 +14,9 @@
 
 For this project, team 3 has elected to move forward with the Built Environment and Active Populations (BEAP) Engine. 
 
-    BEAPEngine is a tool developed by Dr. Daniel Fuller and his team to address the needs of health research professionals for efficient and scalable smartwatch data extraction and analysis. The web app hosting the engine's UI will allow users to upload their raw data downloaded from the respective smartwatch servers depending on the smartwatch model. The engine's different backend components then work toward parsing and analyzing to generate processed and predicted data that is saved to the database and accessible for user download.
+BEAPEngine is a tool developed by Dr. Daniel Fuller and his team to address the needs of health research professionals for efficient and scalable smartwatch data extraction and analysis. The web app hosting the engine's UI will allow users to upload their raw data downloaded from the respective smartwatch servers depending on the smartwatch model. The engine's different backend components then work toward parsing and analyzing to generate processed and predicted data that is saved to the database and accessible for user download.
 
-    The team's role revolves around remodelling the engine's client-side web-based interface to provide users with a more seamless experience. Improvements will also target the speed and efficiency of the web app through the use of machine learning algorithms and/or improvements to the data handling processes.
+The team's role revolves around remodelling the engine's client-side web-based interface to provide users with a more seamless experience. Improvements will also target the speed and efficiency of the web app through the use of machine learning algorithms and/or improvements to the data handling processes.
 
 
 
