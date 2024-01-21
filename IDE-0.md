@@ -18,6 +18,8 @@ BEAPEngine is a tool developed by Dr. Daniel Fuller and his team to address the 
 
 The team's role revolves around remodelling the engine's client-side web-based interface to provide users with a more seamless experience. Improvements will also target the speed and efficiency of the web app through the use of machine learning algorithms and/or improvements to the data handling processes.
 
+![image](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/assets/102385296/7e93c9bd-c728-407c-a02a-73800491593c)
+Figure 1 is taken from Dr. Fuller's BEAPEngine description document
 
 
 ## Software Architecture:
