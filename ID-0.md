@@ -56,7 +56,7 @@ Other wiki pages are representative of the wikis for the different incremental d
 Every pull request will be checked by CI pipeline against all existing tests in repository ensuring seamless integration
 Hosted on Github Actions, our CI pipeline will run for every push to master or on pull requests.
 * Workfow for the pipeline:
-Setup NodeJS and React -> Build both NodeJS and react -> Run all Unit and Integration Tests -> Run all E2E tests -> Automatic deploy to Digital Ocean
+Setup Java and React -> Build both Java and react -> Run all Unit and Integration Tests -> Run all E2E tests -> Automatic deploy to Digital Ocean
  
 ## Smoke Testing: 
 
