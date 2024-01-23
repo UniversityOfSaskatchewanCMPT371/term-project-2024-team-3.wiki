@@ -1,5 +1,5 @@
 # Team 3: Beap Engine
-# Presintation Slides  
+# Presentation Slides  
 https://docs.google.com/presentation/d/16HkNyF2TPJI5lBkLvq_U3FUixSLkHY-M2O1Ebjfsulc/edit?usp=sharing  
 
 ## Team Members: 
