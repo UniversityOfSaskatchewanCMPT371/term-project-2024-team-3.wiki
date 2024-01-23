@@ -38,7 +38,11 @@ Specific step, phase, or activity within the software development life cycle. Fo
 
 ## Issue Tracking: 
 
-For issue tracking the team has chosen to use Github issues as an industry standard well-established tool. 
+We are using GitHub issue because it is a centralized hub for managing and tracking tasks, bugs, or feature requests within a software project. Leveraging Markdown, helps us to format and stylize issue descriptions, comments, and documentation, enhancing readability. Labels help us to categorize and prioritize issues, providing quick insights into their nature or urgency.
+
+Milestones allow us to handle group-related issues, aiding project organization and setting specific goals for development phases. This ensures a structured approach to issue resolution. Assigning tickets to team members is crucial for task delegation, fostering collaboration, and holding individuals accountable for specific responsibilities.
+
+For our issue template, we are going to use the following template "Template: Issue # - Title," which helps to keep track of our issues with a number that streamlines the creation process by providing a predefined structure for issue details. This consistency improves communication and understanding among team members.
 
 ## Wiki Pages: 
 
