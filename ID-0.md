@@ -63,7 +63,7 @@ Setup Java and React -> Build both Java and react -> Run all Unit and Integratio
 * Our initial smoke testing, will consists of using Fitbit and Apple Watch data and upload it to the the server. We will try processing the data and download it as a .csv file. We will also test that the different predicting algorithms generate files (not test to the algorithm themselves). 
 
 ## Status Reporting Mechanisms:
-Github marketplace has actions that allows us to create and publish test results in Github (https://github.com/marketplace/actions/test-reporting) and summary code coverage of tests in Jest (https://github.com/marketplace/actions/jest-coverage-report).
+Github marketplace has actions that allows us to create and publish test results in Github (https://github.com/marketplace/actions/test-reporting) and summary code coverage of tests in Jest (https://github.com/marketplace/actions/jest-coverage-report) to ensure software is in a useful state to be shared.
 
 ## Version Control Structures:  
 Gitflow Structure:  
