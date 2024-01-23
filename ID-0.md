@@ -44,10 +44,10 @@ Milestones allow us to handle group-related issues, aiding project organization 
 
 For our issue template, we are going to use the following template: "Issue #-Title," which helps to keep track of our issues with a number that streamlines the creation process by providing a predefined structure for issue details. This consistency improves communication and understanding among team members.
 
-## Wiki Pages: 
+## Wiki Pages and Notion: 
 
 The wiki page has been designed with a home page with navigation to other portions of the wiki. 
-Other wiki pages are representative of the wikis for the different incremental deliverables. 
+Other wiki pages are representative of the wikis for the different incremental deliverables. Also, we are using notions to keep track of draft of our notes and anything that is not code. 
 
 ## Continuous Integration:
 
