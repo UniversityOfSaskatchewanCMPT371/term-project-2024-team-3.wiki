@@ -1,4 +1,6 @@
 # Team 3: Beap Engine
+# Presintation Slides  
+https://docs.google.com/presentation/d/16HkNyF2TPJI5lBkLvq_U3FUixSLkHY-M2O1Ebjfsulc/edit?usp=sharing  
 
 ## Team Members: 
 
@@ -79,5 +81,5 @@ This structure is beneficial to our project because it allows for an additional 
 * End-to-End Testing: Playwright  
 * UI mock: Figma and Canva 
 * Static code analysis and Code styling: Eslint and Prettier.js
-* Logging: Ask Prof for now
+* Logging: Rollbar
 
