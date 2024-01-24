@@ -1,6 +1,10 @@
 # Team 3: Beap Engine
 # Presentation Slides  
-https://docs.google.com/presentation/d/16HkNyF2TPJI5lBkLvq_U3FUixSLkHY-M2O1Ebjfsulc/edit?usp=sharing  
+https://docs.google.com/presentation/d/16HkNyF2TPJI5lBkLvq_U3FUixSLkHY-M2O1Ebjfsulc/edit?usp=sharing 
+
+ 
+[ID0 Presentation Team3.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14031091/ID0.Presentation.Team3.pdf)
+
 
 ## Team Members: 
 
