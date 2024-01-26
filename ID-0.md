@@ -58,7 +58,7 @@ Other wiki pages are representative of the wikis for the different incremental d
 ## Continuous Integration:
 
 Every pull request will be checked by CI pipeline against all existing tests in repository ensuring seamless integration
-Hosted on Github Actions, our CI pipeline will run for every push to master or on pull requests.
+Hosted on Github Actions, our CI pipeline will run for every push to master/development/release or on pull requests.
 * Workfow for the pipeline:
 Setup Java and React -> Build both Java and react -> Run all Unit and Integration Tests -> Run all E2E tests -> Automatic deploy to Digital Ocean
  
