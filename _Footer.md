@@ -41,3 +41,8 @@
 
 [Testing_Strategy_-_Team_3.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14077828/Testing_Strategy_-_Team_3.pdf)
 
+
+## 11. Activity Report:
+
+[Activity_Report_for_ID1.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14077853/Activity_Report_for_ID1.pdf)
+
