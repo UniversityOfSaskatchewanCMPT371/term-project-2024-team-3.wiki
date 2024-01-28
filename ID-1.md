@@ -24,7 +24,7 @@
 
 [Retrospective for ID1.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14077816/Retrospective.for.ID1.pdf)
 
-## 7. ID2 Requirements for ID2: 
+## 7. ID2 Requirements: 
 
 [Requirments_goal list for ID2.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14077807/Requirments_goal.list.for.ID2.pdf)
 
