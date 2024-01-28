@@ -1,3 +1,0 @@
-# Incremental Deliverable 1:
-
-
