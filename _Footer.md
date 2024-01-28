@@ -1,3 +1,5 @@
+# Incremental Deliverable 1:
+
 ## 1. Team Roles:
 
 [Documentation of team personnel roles for ID1.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14077805/Documentation.of.team.personnel.roles.for.ID1.pdf)
@@ -34,3 +36,8 @@
 ## 9. Testing Matrix:
 
 [Testing Matrix.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14077826/Testing.Matrix.pdf)
+
+## 10. Testing Strategy:
+
+[Testing_Strategy_-_Team_3.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14077828/Testing_Strategy_-_Team_3.pdf)
+
