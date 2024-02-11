@@ -44,4 +44,4 @@
 
 11. Activity Report:
 
-[Activity_Report_for_ID2.pdf][(https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14077853/Activity_Report_for_ID1.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/blob/master/documents/ID2/ID2-_Activity_Report.pdf))
+[Activity_Report_for_ID2.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/blob/master/documents/ID2/ID2-_Activity_Report.pdf)
