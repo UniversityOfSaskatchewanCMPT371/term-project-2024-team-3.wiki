@@ -67,9 +67,9 @@
 
 10. Testing Strategy:
 
-   *  [General Testing Matrix - Sheet1.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14476018/General.Testing.Matrix.-.Sheet1.pdf)
+    *  [General Testing Matrix - Sheet1.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14476018/General.Testing.Matrix.-.Sheet1.pdf)
 
-   *  [Java Testing Strategy.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14476017/Java.Testing.Strategy.pdf)
+    *  [Java Testing Strategy.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14476017/Java.Testing.Strategy.pdf)
 
 
 11. Activity Report:
