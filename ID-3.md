@@ -6,16 +6,15 @@
 
     [ID3- Attendance for meetings.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14475991/ID3-.Attendance.for.meetings.pdf)
 
-
 2. Mini Milestone List:
 
     [ID3- Mini-milestone list.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14475977/ID3-.Mini-milestone.list.pdf)
 
 3. Code Inspection List and Code Review:
 
+    [Code Inspection Outline - Glenn.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14476025/Code.Inspection.Outline.-.Glenn.pdf)
 
     [Api.ts_Code_inspection_checklist.docx.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14476024/Api.ts_Code_inspection_checklist.docx.pdf)
-
 
     [Code Inspection Outline Glenn.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14476026/Code.Inspection.Outline.Glenn.pdf)
 
@@ -49,7 +48,6 @@
 
 6. ID3 Retrospective:
 
-
     [ID3- Retrospective.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14476009/ID3-.Retrospective.pdf)
 
 
@@ -60,11 +58,9 @@
 
 8. Software Project Requirements:
 
-
     [Updates for Software Requirments.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14475973/Updates.for.Software.Requirments.pdf)
 
 9. Testing Matrix:
-
 
     [Test Matrix _ Requirement - Test Cases - Hoja 1.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14476013/Test.Matrix._.Requirement.-.Test.Cases.-.Hoja.1.pdf)
 
@@ -88,13 +84,11 @@
 
 13. Planning Poker:
 
-
     [Playing Poker, Deliverable 3 - Sheet1.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14475954/Playing.Poker.Deliverable.3.-.Sheet1.pdf)
 
     [Planning Poker @February 20, 2024 4a0a8fb21c9e4ffc9966760810b5edbe.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14475957/Planning.Poker.%40February.20.2024.4a0a8fb21c9e4ffc9966760810b5edbe.pdf)
 
 14. Profiling tools documentation:
-
 
     [Profiling_Tool_Documentation_and_Plan_of_Use.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14475962/Profiling_Tool_Documentation_and_Plan_of_Use.pdf)
 
@@ -104,9 +98,8 @@
 
 16. Design:
 
-
     [Processed_Data_Page.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14476023/Processed_Data_Page.pdf)
 
-[Code Inspection Outline - Glenn.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14476025/Code.Inspection.Outline.-.Glenn.pdf)
+
 
 
