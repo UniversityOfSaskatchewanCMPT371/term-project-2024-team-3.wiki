@@ -61,13 +61,16 @@
 
    * [QA - Testing Strategy (ID 4 version) - Team 3.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631117/QA.-.Testing.Strategy.ID.4.version.-.Team.3.pdf)
 
+
 11. ID4 Testing Plan Updates:
 
    * [QA-Testing plan Updates ID 4.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631125/QA-Testing.plan.Updates.ID.4.pdf)
 
+
 12. Profiling:
 
    * [QA - Profiling Front-End Functionalities.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631129/QA.-.Profiling.Front-End.Functionalities.pdf)
+
 
 13. Logs and code Coverage:
 
@@ -83,15 +86,19 @@
 
    * [ID4 Documentation for Planning Poker.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631145/ID4.Documentation.for.Planning.Poker.pdf)
 
+
 16. APIs: 
 
    * Summary: [QuickSummaryAPIDocumentation.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631150/QuickSummaryAPIDocumentation.pdf)
 
+
    * Detailed: [Detailed_API_Documentation.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631155/Detailed_API_Documentation.pdf)
+
 
 17. Backlog from ID4: 
 
    * [ID4 - Backlog.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631157/ID4.-.Backlog.pdf)
+
 
 18. Diagrams: 
 
