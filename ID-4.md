@@ -113,7 +113,6 @@
    * Model:
 [model.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631187/model.pdf)
 
-   * Repository:
-
-    * DOAs:
-    * Service:
+* Repository:
+  * DOAs:
+  * Service:
