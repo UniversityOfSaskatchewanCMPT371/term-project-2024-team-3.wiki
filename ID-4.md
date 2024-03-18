@@ -1,6 +1,6 @@
 # Team 3: ID 4 Wiki
 
-1. Team :
+1. Team:
 
    * Roles: [ID4-Documentation of team personnel roles.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631059/ID4-Documentation.of.team.personnel.roles.pdf)
 
@@ -11,13 +11,11 @@
 
    * Tasks:  [ID4- Assigned Tasks.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631043/ID4-.Assigned.Tasks.pdf)
 
-
    *  Knowledge sharing: [ID4-Tutorials given within the team and other investments in spreading knowledge.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631070/ID4-Tutorials.given.within.the.team.and.other.investments.in.spreading.knowledge.pdf)
 
 2. Mini Milestone List:
 
    *  [ID4-Mini-milestone list.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631064/ID4-Mini-milestone.list.pdf)
-
 
 3. Code Inspection List and Code Review:
 
@@ -29,21 +27,17 @@
 
    *  [ID4- Meetings with stakeholder Documentation.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631079/ID4-.Meetings.with.stakeholder.Documentation.pdf)
 
-
 5. Risk Report:
 
    *  [Deliverable_4_Risk_Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631102/Deliverable_4_Risk_Report.pdf)
-
 
 6. ID4 Retrospective:
 
    * [ID4- Retrospective.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631105/ID4-.Retrospective.pdf)
 
-
 7. ID4 update of software requirements:
 
    * [ID4- Update for Software Requirements.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631111/ID4-.Update.for.Software.Requirements.pdf)
-
 
 8. Project Architecture:
 
@@ -55,7 +49,7 @@
 
    * [QA-Test Matrix _ Requirement - Test Cases - Hoja 1.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631122/QA-Test.Matrix._.Requirement.-.Test.Cases.-.Hoja.1.pdf)
 
-10. Testing Strategy:
+10.Testing Strategy:
 
    * [QA - Testing Strategy (ID 4 version) - Team 3.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631117/QA.-.Testing.Strategy.ID.4.version.-.Team.3.pdf)
 
@@ -100,13 +94,13 @@
 
 18. Diagrams: 
 
-   * User flow diagram: 
+- User flow diagram: 
 
 [Userflowdiagram.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631158/Userflowdiagram.pdf)
 
-   * Class diagrams: 
+- Class diagrams: 
 
-   ** Authentication: 
+  -Authentication: 
 
 
    *** [authentication_uml_class.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631175/authentication_uml_class.pdf)
