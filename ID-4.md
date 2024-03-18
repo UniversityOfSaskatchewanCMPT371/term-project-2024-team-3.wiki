@@ -31,11 +31,11 @@
 
    *  [Deliverable_4_Risk_Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631102/Deliverable_4_Risk_Report.pdf)
 
-## 6. ID4 Retrospective:
+## 6. Retrospective:
 
    * [ID4- Retrospective.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631105/ID4-.Retrospective.pdf)
 
-## 7. ID4 update of software requirements:
+## 7. Update of Software Requirements:
 
    * [ID4- Update for Software Requirements.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631111/ID4-.Update.for.Software.Requirements.pdf)
 
@@ -54,7 +54,7 @@
    * [QA - Testing Strategy (ID 4 version) - Team 3.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631117/QA.-.Testing.Strategy.ID.4.version.-.Team.3.pdf)
 
 
-## 11. ID4 Testing Plan Updates:
+## 11. Testing Plan Updates:
 
    * [QA-Testing plan Updates ID 4.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631125/QA-Testing.plan.Updates.ID.4.pdf)
 
@@ -69,7 +69,7 @@
    * [QA - Logs of tests and Code Coverage ID 4.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631133/QA.-.Logs.of.tests.and.Code.Coverage.ID.4.pdf)
 
 
-## 14. ID5 plan:
+## 14. ID5 Plan:
 
    * [Plan for ID5.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631140/Plan.for.ID5.pdf)
 
@@ -87,18 +87,18 @@
    * Detailed: [Detailed_API_Documentation.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631155/Detailed_API_Documentation.pdf)
 
 
-## 17. Backlog from ID4: 
+## 17. Backlog From ID4: 
 
    * [ID4 - Backlog.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631157/ID4.-.Backlog.pdf)
 
 
 ## 18. Diagrams: 
 
-### 18.1 User flow diagram:
+### 18.1 User Flow Diagram:
 
    * [Userflowdiagram.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631158/Userflowdiagram.pdf)
 
-### 18.2 Class diagrams: 
+### 18.2 Class Diagrams: 
 
    * Authentication:
 [authentication_uml_class.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631175/authentication_uml_class.pdf)
