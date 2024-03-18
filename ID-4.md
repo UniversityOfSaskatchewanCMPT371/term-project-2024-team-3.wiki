@@ -94,8 +94,7 @@
 
 ## 18. Diagrams: 
 
-### User flow diagram: 
-[Userflowdiagram.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631158/Userflowdiagram.pdf)
+### User flow diagram: [Userflowdiagram.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631158/Userflowdiagram.pdf)
 
 ### Class diagrams: 
 
