@@ -32,7 +32,7 @@
 
 5. Risk Report:
 
-   *  Stakeholder meetings: [ID4- Meetings with stakeholder Documentation.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631079/ID4-.Meetings.with.stakeholder.Documentation.pdf)[Deliverable_4_Risk_Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631102/Deliverable_4_Risk_Report.pdf)
+   *  Stakeholder meetings: [Deliverable_4_Risk_Report.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631102/Deliverable_4_Risk_Report.pdf)
 
 
 6. ID4 Retrospective:
