@@ -49,7 +49,7 @@
 
    * [ID4 Project Architecture.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631112/ID4.Project.Architecture.pdf)
 
-9. Testing Matrix:
+9 . Testing Matrix:
 
    * [QA- General Testing Matrix - Sheet1.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631121/QA-.General.Testing.Matrix.-.Sheet1.pdf)
 
