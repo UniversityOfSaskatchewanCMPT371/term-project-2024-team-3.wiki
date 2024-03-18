@@ -17,7 +17,7 @@
 
    *  [ID4-Mini-milestone list.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631064/ID4-Mini-milestone.list.pdf)
 
-## 3. Code Inspection List and Code Review:
+## 3. Code Inspections:
 
    *  Inspection 1:  [Requirements and Test Matrix Peer Review March 14th.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631092/Requirements.and.Test.Matrix.Peer.Review.March.14th.pdf)
 
