@@ -95,7 +95,6 @@
 ## 18. Diagrams: 
 
 ### User flow diagram: 
-
 [Userflowdiagram.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631158/Userflowdiagram.pdf)
 
 ### Class diagrams: 
@@ -104,19 +103,15 @@
 [authentication_uml_class.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631175/authentication_uml_class.pdf)
 
    * Controllers:
- 
 [controller_uml_class.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631179/controller_uml_class.pdf)
 
    * Interceptor:
-
 [interceptor_authInterceptor_uml_class.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631180/interceptor_authInterceptor_uml_class.pdf)
 
    * MetaData DTOs:
-
 [metadata_dto_uml_class.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631183/metadata_dto_uml_class.pdf)
 
    * Model:
-
 [model.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631187/model.pdf)
 
    * Repository:
