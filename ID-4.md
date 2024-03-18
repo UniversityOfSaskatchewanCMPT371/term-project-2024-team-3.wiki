@@ -115,4 +115,12 @@
 
 * Repository:
   * DOAs:
+[baseRepository_uml_class.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631445/baseRepository_uml_class.pdf)
+
+[objectDaos.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631443/objectDaos.pdf)
+
   * Service:
+[base_service_uml_class.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631448/base_service_uml_class.pdf)
+
+
+[repo_object_service_uml_class.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631447/repo_object_service_uml_class.pdf)
