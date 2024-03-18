@@ -55,7 +55,7 @@
 
    * [QA-Test Matrix _ Requirement - Test Cases - Hoja 1.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631122/QA-Test.Matrix._.Requirement.-.Test.Cases.-.Hoja.1.pdf)
 
-10. Testing Strategy:
+10 . Testing Strategy:
 
    * [QA - Testing Strategy (ID 4 version) - Team 3.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631117/QA.-.Testing.Strategy.ID.4.version.-.Team.3.pdf)
 
