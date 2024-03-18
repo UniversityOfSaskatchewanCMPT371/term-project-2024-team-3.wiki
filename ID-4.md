@@ -59,7 +59,7 @@
 
 10. Testing Strategy:
 
->  [QA - Testing Strategy (ID 4 version) - Team 3.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631117/QA.-.Testing.Strategy.ID.4.version.-.Team.3.pdf)
+   * [QA - Testing Strategy (ID 4 version) - Team 3.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631117/QA.-.Testing.Strategy.ID.4.version.-.Team.3.pdf)
 
 
 11. ID4 Testing Plan Updates:
