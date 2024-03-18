@@ -37,7 +37,7 @@
 
 6. ID4 Retrospective:
 
-   * [ID4- Meetings with stakeholder Documentation.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631079/ID4-.Meetings.with.stakeholder.Documentation.pdf)[ID4- Retrospective.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631105/ID4-.Retrospective.pdf)
+   * [ID4- Retrospective.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631105/ID4-.Retrospective.pdf)
 
 
 7. ID4 update of software requirements:
