@@ -168,3 +168,16 @@
 
    * [Implementation Considerations.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14861270/Implementation.Considerations.pdf)
 
+## 21. Vulnerability Reports: 
+
+   * [BEAPENGINE_Vulnerability_Report_1 (1).pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14861400/BEAPENGINE_Vulnerability_Report_1.1.pdf)
+
+   * [Beap_Engine_Report_2_-_Deep_Scan.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14861401/Beap_Engine_Report_2_-_Deep_Scan.pdf)
+
+   * [Beap_Engine_Report_3_sign_up_page.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14861404/Beap_Engine_Report_3_sign_up_page.pdf)
+
+## 22. System Manual: 
+
+   * [Manual_for_Using_the_System.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14861413/Manual_for_Using_the_System.pdf)
+
+
