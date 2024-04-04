@@ -12,4 +12,3 @@ Welcome to the term-project-2024-team-3 wiki!
 
 ## [ID 5](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/wiki/ID-5)
 
-## [ID 6](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/wiki/ID-6)
