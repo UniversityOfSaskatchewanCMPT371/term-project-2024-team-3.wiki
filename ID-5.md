@@ -136,6 +136,15 @@
   * Service:
     - [base_service_uml_class.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631448/base_service_uml_class.pdf)
     - [repo_object_service_uml_class.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14631447/repo_object_service_uml_class.pdf)
+  * Updated:
+    - Services: [UpdatedServiceClasses.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14861312/UpdatedServiceClasses.pdf)
+    - DAOs: [UpdatedDAOClasses.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14861320/UpdatedDAOClasses.pdf)
+    - Controllers: [UpdatedController.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14861338/UpdatedController.pdf)
+
+### 18.3 BEAPEngine Database Schema: 
+
+   * [BeapEngineScheme.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14861256/BeapEngineScheme.pdf)
+
 
 ## 19. Page Designs: 
 
@@ -154,3 +163,8 @@
    * Progress Bar:[Progressbar.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14861185/Progressbar.pdf)
 
    * Profile Page: [User Profile Page.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14861201/User.Profile.Page.pdf)
+
+## 20. Implementation Considerations: 
+
+   * [Implementation Considerations.pdf](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-2024-team-3/files/14861270/Implementation.Considerations.pdf)
+
